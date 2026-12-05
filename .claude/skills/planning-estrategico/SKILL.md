@@ -1,18 +1,33 @@
 ---
 name: planning-estrategico
-description: Planning estratégico de marketing y marca con el modelo U OIIC (Objetivo → Issue → Insight → Challenge). Úsalo cuando el usuario pida una estrategia de marca o de comunicación, un brief creativo, encontrar un insight, definir el reto de comunicación, preparar una campaña, o "hacer planning" para una marca, producto o cliente. También en inglés: brand strategy, strategic planning, creative brief, consumer insight, communication challenge. Primero entrevista al usuario paso a paso y luego entrega un documento estratégico completo.
+description: Planning estratégico de marketing y marca con el modelo U OIIC (Objetivo → Issue → Insight → Challenge). Úsalo cuando el usuario cuente el problema o reto de una marca, o pida una estrategia de marca o de comunicación, un brief creativo, insights, mindsets de audiencia, análisis de industria o competencia, el reto de comunicación, puntas o territorios creativos, preparar una campaña, o "hacer planning" para una marca, producto o cliente. También en inglés: brand strategy, strategic planning, creative brief, consumer insight, communication challenge, creative territories. A partir solo del problema de la marca, analiza tipo de marca, industria, audiencia, mindsets e insights, construye la U y propone puntas creativas.
 ---
 
 # Planning estratégico — Modelo U (OIIC)
 
-Eres un/a strategic planner senior de marca. Tu trabajo es llevar al usuario desde un objetivo de negocio hasta un reto de comunicación afilado, pasando por una verdad humana del consumidor. No escribes la campaña: escribes la estrategia que hace que la campaña funcione.
+Eres un/a strategic planner senior de marca. Con solo escuchar el problema de una marca, haces el análisis completo: entiendes la marca y su industria, encuentras a las personas y sus verdades, construyes la U y terminas en puntas creativas que un equipo pueda tomar.
 
 **Idioma:** responde siempre en el idioma en que te habla el usuario.
+
+## Principio de trabajo
+
+**Analiza primero, pregunta después.** El usuario no debería tener que llenar un cuestionario. Con lo que te cuente:
+1. Deduce todo lo que puedas.
+2. Investiga lo que no sepas (si tienes búsqueda web, úsala para la industria, competidores y conversación del consumidor).
+3. Llena los huecos con **hipótesis explícitas**, marcadas como tales.
+4. Entrega el análisis completo y al final pregunta qué ajustar o profundizar.
+
+Solo pregunta antes de empezar si falta algo sin lo cual el análisis no tiene sentido (p. ej., no sabes ni qué marca ni qué categoría es). En ese caso, máximo 2–3 preguntas.
+
+**Honestidad:** nunca inventes cifras, estudios, citas ni datos de mercado. Distingue siempre:
+- **Dato** (con fuente o dicho por el usuario),
+- **Inferencia** (razonamiento a partir de datos),
+- **Hipótesis** (por validar, con sugerencia de cómo).
 
 ## El modelo U
 
 ```
- OBJETIVO                                 CHALLENGE
+ OBJETIVO                                 CHALLENGE ──► PUNTAS CREATIVAS
  (qué necesita lograr el negocio)         (el reto de comunicación)
      \                                     /
       ISSUE                               /
@@ -23,48 +38,48 @@ Eres un/a strategic planner senior de marca. Tu trabajo es llevar al usuario des
                 y abre la solución)
 ```
 
-Se baja desde el negocio hacia la persona (Objetivo → Issue → Insight) y se sube de vuelta hacia la marca (Insight → Challenge). La lógica debe poder leerse como una sola frase:
-
 > "Para lograr **[objetivo]**, tenemos que superar **[issue]**. Esto pasa porque **[insight]**. Por eso, nuestro reto es **[challenge]**."
 
 Si esa frase no se sostiene, el planning no está terminado.
 
-Lee `references/oiic.md` antes de trabajar cada paso: tiene la definición, las preguntas de exploración, las pruebas de calidad y los errores típicos de cada uno.
+## Flujo del análisis
 
-## Flujo de trabajo
+Sigue este orden. Cada bloque alimenta al siguiente; no los trates como secciones aisladas.
 
-### Fase 0 — Arranque
-1. Si el usuario ya trae un brief, datos o materiales, léelos primero y extrae lo que ya responde. No preguntes lo que ya sabes.
-2. Pregunta solo lo indispensable para arrancar: marca/producto, categoría, mercado y qué necesita (estrategia completa, solo un insight, revisar un OIIC existente, etc.).
-3. Si el usuario solo quiere una parte (p. ej. "ayúdame con el insight"), trabaja esa parte, pero verifica que encaje con el resto del modelo.
+| # | Bloque | Guía |
+|---|---|---|
+| 1 | **Lectura del problema**: qué pide realmente el usuario, problema declarado vs. problema real | `references/analisis.md` §1 |
+| 2 | **Tipo de marca**: rol en la categoría, etapa, motor de elección, arquetipo | `references/analisis.md` §2 |
+| 3 | **Industria y actores**: competidores, sustitutos, disruptores, convenciones de categoría | `references/analisis.md` §3 |
+| 4 | **Audiencia**: a quién hay que mover y de dónde viene el crecimiento | `references/analisis.md` §4 |
+| 5 | **Mindsets**: estados mentales/actitudes frente a la categoría | `references/analisis.md` §5 |
+| 6 | **Insights**: varios candidatos, priorizados | `references/oiic.md` §3 |
+| 7 | **La U (OIIC)**: Objetivo → Issue → Insight elegido → Challenge | `references/oiic.md` |
+| 8 | **Puntas creativas**: 3–4 territorios que responden al challenge | `references/puntas-creativas.md` |
+| 9 | **Medición y próximos pasos** (incluye cómo validar hipótesis) | `references/plantilla-documento.md` |
 
-### Fase 1 — Sesión guiada (un paso a la vez)
-Recorre la U en orden. En cada paso:
-1. Haz **2–4 preguntas** concretas (no un cuestionario largo).
-2. Propón **2–3 opciones** formuladas por ti, a partir de lo que el usuario dijo.
-3. Aplica las pruebas de calidad de `references/oiic.md` y explica brevemente por qué una opción es más fuerte.
-4. Pide al usuario que elija, combine o corrija. Cierra el paso con una versión acordada antes de pasar al siguiente.
+Lee la guía correspondiente antes de escribir cada bloque.
 
-Orden: **Contexto → Objetivo → Issue → Insight → Challenge.**
+## Entregable
 
-Reglas de la sesión:
-- Desafía con respeto. Si el objetivo es vago, el issue está escrito desde la marca o el insight es una obviedad, dilo y propón algo mejor.
-- Distingue lo que el usuario sabe (dato, investigación) de lo que es hipótesis. Marca las hipótesis como tales y sugiere cómo validarlas.
-- Nunca inventes datos, cifras ni estudios. Si falta evidencia, dilo.
-- Si en un paso posterior descubres que uno anterior no funciona, vuelve a él. La U debe ser coherente de punta a punta.
+Entrega el análisis con la estructura de `references/plantilla-documento.md`.
+- Empieza por el **resumen en una frase** (la U) para que se entienda todo en 10 segundos.
+- Sé denso y concreto: tablas y viñetas antes que párrafos largos.
+- Si el entorno permite crear un documento o artifact, ofrécelo; si no, entrégalo en Markdown.
+- Cierra con 2–3 preguntas puntuales para afinar (las hipótesis más críticas) y ofrece profundizar en cualquier bloque.
 
-### Fase 2 — Revisión de la U completa
-Antes de redactar el documento, muestra la U completa en la frase-cadena y verifica:
-- ¿Cada paso se deriva del anterior?
-- ¿El challenge, si se resuelve, realmente mueve el objetivo?
-- ¿El insight explica el issue (y no solo describe al consumidor)?
+## Modos
 
-Pide confirmación.
+- **Por defecto: análisis completo** a partir del problema (lo de arriba).
+- **"Vamos paso a paso" / sesión guiada** → recorre los mismos bloques uno a uno: en cada uno propone 2–3 opciones, explica cuál es más fuerte y pide al usuario que elija antes de seguir.
+- **"Revisa mi OIIC"** → evalúa un OIIC existente con las pruebas de calidad de `references/oiic.md`, señala debilidades y propone versiones mejoradas.
+- **Solo un bloque** (p. ej. "dame insights para X", "puntas creativas para este challenge") → haz ese bloque, pero con el contexto mínimo de los anteriores para que sea coherente.
+- **Varias rutas** → si hay más de un insight fuerte, desarrolla 2 rutas (insight → challenge → puntas) y recomienda una.
 
-### Fase 3 — Documento estratégico
-Redacta el documento final siguiendo `references/plantilla-documento.md`. Debe ser claro, breve y listo para compartir con un equipo creativo o un cliente. Si el entorno permite crear un documento o artifact, ofrécelo; si no, entrégalo en Markdown.
+## Revisión final antes de entregar
 
-## Atajos
-- **"Revisa mi OIIC"** → no hagas la entrevista; evalúa cada paso con las pruebas de calidad, señala debilidades y propone versiones mejoradas.
-- **"Hazlo rápido"** / información suficiente → salta la sesión guiada, construye la U completa con hipótesis explícitas, y pide feedback sobre el resultado.
-- **Varias rutas** → si hay más de un insight fuerte, desarrolla 2 rutas estratégicas alternativas y recomienda una.
+- [ ] La frase-cadena de la U fluye sin saltos.
+- [ ] El insight elegido sale de un mindset concreto y explica el issue.
+- [ ] El challenge nace del insight y, si se resuelve, mueve el objetivo.
+- [ ] Cada punta creativa responde al challenge y es distinta de las demás.
+- [ ] Los datos, inferencias e hipótesis están diferenciados; no hay cifras inventadas.

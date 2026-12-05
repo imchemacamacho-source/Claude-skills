@@ -1,60 +1,77 @@
 # Plantilla — Documento estratégico
 
-Usa esta estructura para el entregable final. Sé breve: cada sección debe leerse en segundos. Traduce los títulos si el usuario trabaja en otro idioma.
+Usa esta estructura para el entregable. Sé denso y concreto: tablas y viñetas antes que párrafos. Traduce los títulos si el usuario trabaja en otro idioma. Marca datos, inferencias e hipótesis.
 
 ---
 
-# [Marca / Proyecto] — Estrategia de comunicación
+# [Marca / Proyecto] — Planning estratégico
 
-**Fecha:** · **Preparado por:** · **Versión:**
+**Fecha:** · **Versión:**
 
-## 1. Resumen en una frase
+## 0. La estrategia en una frase
 > Para lograr [objetivo], tenemos que superar [issue]. Esto pasa porque [insight]. Por eso, nuestro reto es [challenge].
 
-## 2. Contexto
-- **Marca / producto:**
-- **Categoría y competencia:**
-- **Situación actual / por qué ahora:**
-- **Restricciones y mandatorios:**
+## 1. Lectura del problema
+- **Problema declarado:**
+- **Problema real (hipótesis):**
+- **Tipo de problema / qué se necesita:**
 
-## 3. El modelo U
+## 2. Tipo de marca
+[Tabla de dimensiones relevantes]
+**En una línea:** Es una marca [rol] de [categoría], que se elige por [motor] y hoy está en [etapa].
+**Implicación estratégica:**
 
-### Objetivo
-[Una frase. Qué, a quién, cuánto, cuándo.]
+## 3. Industria y actores
+[Tabla: actor · tipo · posicionamiento en una frase]
+- **Convenciones de la categoría:**
+- **Tendencias relevantes:**
+- **Espacio en blanco:**
 
-### Issue
-[La barrera desde el consumidor. 1–3 frases.]
+## 4. Audiencia
+- **De dónde viene el crecimiento:**
+- **Audiencia prioritaria (como persona):**
+- **Relación actual con la marca:**
 
-### Insight
-> "[El insight en voz de la persona, en primera persona si ayuda.]"
+## 5. Mindsets
+[Tabla de 3–5 mindsets]
+**Mindset prioritario:** [nombre] — por qué.
 
-[1–2 frases explicando la tensión y por qué explica el issue.]
-**Evidencia:** [fuente / dato] — o — **Hipótesis por validar:** [cómo validarla]
+## 6. Insights
+[Tabla de 4–6 insights candidatos con evaluación]
+**Insight principal:**
+> "[En voz de la persona.]"
+[Por qué ganó.] **Evidencia / hipótesis por validar:**
 
-### Challenge
-**¿Cómo hacemos que…?**
-[Reto de comunicación.]
-**De:** [percepción/conducta actual] → **A:** [percepción/conducta deseada]
+## 7. La U (OIIC)
+| | |
+|---|---|
+| **Objetivo** | Qué, a quién, cuánto, cuándo |
+| **Issue** | La barrera desde el consumidor |
+| **Insight** | El insight principal |
+| **Challenge** | ¿Cómo hacemos que…? · De: … → A: … |
 
-## 4. Brief creativo
-- **Público:** quién es, descrito como persona (no solo demografía).
+## 8. Puntas creativas
+Para cada punta (3–4): nombre · idea en una frase · cómo responde al challenge · tono · línea ilustrativa · cómo podría vivir · por qué funciona / riesgo.
+**Recomendación:** [punta] — por qué.
+
+## 9. Brief creativo (resumen)
+- **Público:**
 - **Qué queremos que piensen / sientan / hagan:**
-- **Mensaje clave (proposición única):**
+- **Mensaje clave:**
 - **Razones para creer:**
 - **Tono:**
 - **Mandatorios:**
-- **Canales / puntos de contacto sugeridos:** (orientativo, no ejecución)
 
-## 5. Medición
-- **KPI principal** (ligado al objetivo):
-- **Indicadores de comunicación** (ligados al challenge):
-- **Cómo validar el insight** (si es hipótesis):
+## 10. Medición y próximos pasos
+- **KPI principal** (objetivo):
+- **Indicadores de comunicación** (challenge):
+- **Hipótesis críticas y cómo validarlas:**
+- **Próximos pasos:**
 
-## 6. Próximos pasos
-- [ ]
-- [ ]
+## Para afinar
+2–3 preguntas puntuales al usuario sobre las hipótesis más críticas.
 
 ---
 
 ### Si hay rutas alternativas
-Añade una sección "Rutas estratégicas" con, para cada ruta: insight, challenge, ventaja y riesgo. Cierra con una recomendación y su porqué.
+Añade "Rutas estratégicas": por ruta, insight → challenge → puntas, con ventaja y riesgo. Cierra con una recomendación.

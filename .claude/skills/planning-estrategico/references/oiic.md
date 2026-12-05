@@ -98,6 +98,16 @@ No conviertas el contexto en un análisis eterno. Recoge solo lo que alimenta la
 
 Marca siempre si el insight está **validado** (con qué fuente) o es una **hipótesis** por validar.
 
+### Varios insights, priorizados
+
+Genera **4–6 insights candidatos**, principalmente del mindset prioritario (puede haber alguno de otro mindset si es muy fuerte). Para cada uno indica de qué mindset sale y evalúalo:
+
+| Insight | Mindset | Tensión | Explica el issue | Oportunidad para la marca | Fuerza |
+|---|---|---|---|---|---|
+| "..." | ... | Alta/Media/Baja | Sí/Parcial/No | Alta/Media/Baja | ★★★ |
+
+Luego elige **el insight principal** (el que mejor explica el issue y abre la mayor oportunidad para esta marca) y explica en 1–2 frases por qué ganó. Si dos están empatados, considera desarrollar dos rutas.
+
 ---
 
 ## 4. CHALLENGE — el reto de comunicación
